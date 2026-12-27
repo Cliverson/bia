@@ -13,9 +13,9 @@ set -euo pipefail
 
 # ---------- Configuração do ambiente ----------
 REGION="${REGION:-us-east-1}"
-CLUSTER="${CLUSTER:-cluster-bia}"          # ou cluster-bia-alb
-SERVICE="${SERVICE:-service-bia}"          # ou service-bia-alb
-TASK_FAMILY="${TASK_FAMILY:-task-def-bia}" # ou task-def-bia-alb
+CLUSTER="${CLUSTER:-cluster-ecs-bia}"      # ou cluster-bia-alb
+SERVICE="${SERVICE:-task-ecs-bia-service-q4oazi83}"      # ou service-bia-alb
+TASK_FAMILY="${TASK_FAMILY:-task-ecs-bia}" # ou task-def-bia-alb
 ECR_REPO="${ECR_REPO:-bia}"
 WAIT_TIMEOUT="${WAIT_TIMEOUT:-600}"        # segundos esperando o service estabilizar
 # ----------------------------------------------
